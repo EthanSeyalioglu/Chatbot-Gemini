@@ -1,0 +1,114 @@
+
+.main-box {
+  background-color: #5e453f;
+  height: 620px;
+  width: 750px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  box-shadow: rgba(39, 30, 26, 0.82) 12px -12px 1px 0;
+}
+
+.box-contents {
+  max-width: 100%;
+  max-height: 100%;
+  min-width: 100%;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.message-box {
+  margin: 20px;
+  flex: 1;
+  background-color: rgba(255, 255, 255, 0.60);
+  border-radius: 15px;
+  border-color: black;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.bottom-bar {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin: 0 20px 20px 20px;
+}
+
+.input-bubble {
+  flex: auto auto;
+  background-color: white;
+  border-radius: 15px;
+  min-height: 40px;
+  border-style: none;
+  width: 85%;
+  margin-right: 10px;
+  font-size: 16px;
+}
+
+.send-button {
+  flex: 1;
+  border-style: none;
+  border-radius: 15px;
+  font-weight: bold;
+  background-color: #2b2a2a;
+  color: white;
+}
+.send-button:hover {
+  background-color: #353535;
+  transition: background-color 0.3s;
+}
+.send-button:active {
+  box-shadow: #171717 2px 2px 1px inset;
+}
+
+.chat-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.message-bubble-user {
+  align-self: flex-start;
+  display: inline-block;
+  max-width: 60%;
+  overflow-wrap: break-word;
+  white-space: normal;
+  font-family: Futura, "Times New Roman", Times, serif;
+  color: white;
+  padding: 5px;
+  border-radius: 10px;
+  margin: 10px;
+  background-color: rgba(89, 175, 89, 0.70);
+  box-shadow: rgba(23, 23, 23, 0.4) 3px 3px 1px;
+}
+
+.message-bubble-bot {
+  align-self: flex-end;
+  display: inline-block;
+  max-width: 60%;
+  overflow-wrap: break-word;
+  white-space: normal;
+  font-family: Futura, "Times New Roman", Times, serif;
+  color: white;
+  padding: 5px;
+  border-radius: 10px;
+  margin: 10px;
+  background-color: rgba(43, 128, 228, 0.7);
+  box-shadow: rgba(23, 23, 23, 0.4) 3px 3px 1px;
+}
+
+.loading {
+  align-self: flex-end;
+  display: inline-block;
+  max-width: 60%;
+  overflow-wrap: break-word;
+  white-space: normal;
+  font-family: Futura, "Times New Roman", Times, serif;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 10px;
+  margin: 10px;
+  background-color: rgba(119, 119, 119, 0.7);
+  box-shadow: rgba(23, 23, 23, 0.4) 3px 3px 1px;
+}
